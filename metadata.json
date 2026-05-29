@@ -1,0 +1,6 @@
+{
+  "name": "Creamify",
+  "description": "A secure baby-pink loyalty card application with local Room persistence, dual user/manager roles, dynamic analytics, payment gateway simulation with visual confirmation, and responsive dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
